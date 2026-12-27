@@ -1,5 +1,7 @@
 # Marketing OS
 
+**Live site:** https://harness-marketing-os.vercel.app
+
 Desktop **control tower for AI video & meme pipelines**. Scrape the web, pool ideas, send them to projects, then drive **Claude Code / Codex / OpenCode** from one Electron app — live terminal or one-click autopilot — with brand assets injected automatically and every output catalogued.
 
 Built for a Bangla/English social-media publishing workflow: it can autonomously **find clips, make memes/videos, and post them to Facebook Pages on a schedule**, all through skill-driven Claude sessions.

@@ -1,0 +1,370 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Marketing OS — Control tower for AI video &amp; meme pipelines</title>
+  <meta name="description" content="Marketing OS is a desktop control tower for AI video and meme pipelines: scrape ideas, drive Claude Code / Codex / OpenCode in a live terminal or one-click autopilot, and publish to Facebook Pages on a schedule with a Postgres content registry and QC gate." />
+  <meta property="og:title" content="Marketing OS — Control tower for AI video & meme pipelines" />
+  <meta property="og:description" content="Scrape → brief → agent run → gallery. One Electron app to plan, produce and publish AI video, static and meme content." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2334A853'/%3E%3Ctext x='32' y='42' font-family='Arial,Helvetica,sans-serif' font-size='30' font-weight='800' fill='%23fff' text-anchor='middle'%3EMO%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="wrap topbar-in">
+      <a class="brand" href="#top" aria-label="Marketing OS home">
+        <span class="logo">MO</span>
+        <span class="brand-txt">Marketing OS <span class="ver">v0.1.0</span></span>
+      </a>
+      <nav class="nav" aria-label="Sections">
+        <a href="#studios">Studios</a>
+        <a href="#pipeline">Pipeline</a>
+        <a href="#guardrails">Guardrails</a>
+        <a href="#features">Features</a>
+        <a href="#start">Quick start</a>
+      </nav>
+      <a class="btn btn-ghost btn-sm" href="https://github.com/ahnough/harness" target="_blank" rel="noopener">
+        <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.42 7.42 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+        GitHub
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="dot"></span> Electron desktop app · local-first</p>
+          <h1>The control tower for <span class="grad">AI video &amp; meme pipelines</span>.</h1>
+          <p class="lede">
+            Scrape the web, pool ideas, send them to projects, then drive
+            <b>Claude Code</b>, <b>Codex</b> or <b>OpenCode</b> from one app —
+            live terminal or one-click autopilot — with brand assets injected
+            automatically and every output catalogued.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#start">Clone &amp; run</a>
+            <a class="btn btn-ghost" href="https://github.com/ahnough/harness" target="_blank" rel="noopener">View repository</a>
+          </div>
+          <div class="hero-meta"><span>Bangla / English social publishing</span><span>ffmpeg · yt-dlp · PostgreSQL · Graph API</span></div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="window">
+            <div class="window-bar">
+              <span class="wdot r"></span><span class="wdot y"></span><span class="wdot g"></span>
+              <span class="window-title">Marketing OS — Dashboard</span>
+            </div>
+            <img class="window-img" src="shots/dashboard.png" alt="Marketing OS dashboard showing project, idea pool, tool and session counters with quick start guide" width="1452" height="878" />
+          </div>
+          <div class="float-card fc-1"><b>6</b><span>studios ready</span></div>
+          <div class="float-card fc-2"><b>3</b><span>agent CLIs</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="At a glance">
+      <div class="wrap stats-grid">
+        <div class="stat"><b>18</b><span>app views — projects, studios, registry, performance</span></div>
+        <div class="stat"><b>3</b><span>agent CLIs — Claude Code, Codex, OpenCode</span></div>
+        <div class="stat"><b>4</b><span>dedup layers — sha256, pHash, source window, semantic RAG</span></div>
+        <div class="stat"><b>2</b><span>scheduled bots — Meme Studio &amp; Video Studio</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="studios">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="eyebrow">Studios</p>
+          <h2>One app, six ways to ship content.</h2>
+          <p class="sec-sub">Every studio is a scheduled Claude session with a brief, brand assets, a skill and a pipeline — not a blank chat box.</p>
+        </div>
+
+        <div class="studio-shell">
+          <div class="tabs" role="tablist" aria-label="Studios">
+            <button class="tab is-active" role="tab" aria-selected="true" data-tab="memes">Meme Studio</button>
+            <button class="tab" role="tab" aria-selected="false" data-tab="videos">Video Studio</button>
+            <button class="tab" role="tab" aria-selected="false" data-tab="statics">Static Studio</button>
+            <button class="tab" role="tab" aria-selected="false" data-tab="create">Create Studio</button>
+            <button class="tab" role="tab" aria-selected="false" data-tab="projects">Projects</button>
+            <button class="tab" role="tab" aria-selected="false" data-tab="repo">Repo Launch</button>
+          </div>
+
+          <div class="tab-panels">
+            <article class="tab-panel is-active" data-panel="memes" role="tabpanel">
+              <div class="panel-copy">
+                <h3>Meme Studio</h3>
+                <p>Scheduled Claude sessions search YouTube with <code>yt-dlp</code>, download a meme-sized movie beat, burn Bangla top/bottom captions, render 1080² / 9:16 and auto-post to the chosen Facebook Page.</p>
+                <ul>
+                  <li>Actors rotate across popular Bangla &amp; Hindi cinema — never old black-and-white classics.</li>
+                  <li>Clips are never reused from the last 14 days.</li>
+                  <li>YouTube download and auto-post are mandatory rules in every run.</li>
+                </ul>
+                <div class="chips"><span>ytclip.py</span><span>memepipeline.py</span><span>fbpost.py</span></div>
+              </div>
+              <div class="panel-shot"><div class="window sm"><div class="window-bar"><span class="wdot r"></span><span class="wdot y"></span><span class="wdot g"></span><span class="window-title">Meme Studio</span></div><img src="shots/memes.png" alt="Meme Studio configuration screen in Marketing OS" loading="lazy" /></div></div>
+            </article>
+
+            <article class="tab-panel" data-panel="videos" role="tabpanel" hidden>
+              <div class="panel-copy">
+                <h3>Video Studio</h3>
+                <p>Produces our own exactly 20-second videos from approved assets only — voiceover, subtitles, music, brand intro and logo animation — then posts them to the Page.</p>
+                <ul>
+                  <li>Animation style presets (UI Animation Explainer 01–04) and content type angle.</li>
+                  <li>Google Drive <code>Asset</code> folder pulls brand logos, colors, fonts and style-guide.</li>
+                  <li>First-comment CTA posted as the Page author after publishing.</li>
+                </ul>
+                <div class="chips"><span>20-second scripts</span><span>Drive assets</span><span>auto Q&amp;A</span></div>
+              </div>
+              <div class="panel-shot"><div class="window sm"><div class="window-bar"><span class="wdot r"></span><span class="wdot y"></span><span class="wdot g"></span><span class="window-title">Video Studio</span></div><img src="shots/videos.png" alt="Video Studio configuration screen in Marketing OS" loading="lazy" /></div></div>
+            </article>
+
+            <article class="tab-panel" data-panel="statics" role="tabpanel" hidden>
+              <div class="panel-copy">
+                <h3>Static Studio</h3>
+                <p>One brand-consistent square static per run, generated from approved assets with optional custom uploads or a source URL — then verified and published.</p>
+                <ul>
+                  <li>Custom content: multi-select images/videos copied into the studio workspace.</li>
+                  <li>Skill picker and animation-preset variables injected into the prompt.</li>
+                  <li>Duplicate check → record → QC → publish gate still applies.</li>
+                </ul>
+                <div class="chips"><span>1:1 static</span><span>brand rules</span><span>gated publish</span></div>
+              </div>
+              <div class="panel-shot"><div class="window sm"><div class="window-bar"><span class="wdot r"></span><span class="wdot y"></span><span class="wdot g"></span><span class="window-title">Static Studio</span></div><img src="shots/statics.png" alt="Static Studio configuration screen in Marketing OS" loading="lazy" /></div></div>
+            </article>
+
+            <article class="tab-panel" data-panel="create" role="tabpanel" hidden>
+              <div class="panel-copy">
+                <h3>Create Studio</h3>
+                <p>Hand the bot one specific asset: pick a studio type, describe exactly what to create, attach images or videos, and approve it before it posts.</p>
+                <ul>
+                  <li>Single-shot generation from a custom prompt — fully separate from the scheduled studios.</li>
+                  <li>Custom assets: upload files or paste a URL / local path.</li>
+                  <li>Caption field used when posting.</li>
+                </ul>
+                <div class="chips"><span>one-off</span><span>approval first</span><span>custom assets</span></div>
+              </div>
+              <div class="panel-shot"><div class="window sm"><div class="window-bar"><span class="wdot r"></span><span class="wdot y"></span><span class="wdot g"></span><span class="window-title">Create Studio</span></div><img src="shots/create.png" alt="Create Studio screen in Marketing OS" loading="lazy" /></div></div>
+            </article>
+
+            <article class="tab-panel" data-panel="projects" role="tabpanel" hidden>
+              <div class="panel-copy">
+                <h3>Projects</h3>
+                <p>One workspace per channel or brand: <code>workspaces/&lt;slug&gt;/</code> with agent files, briefs, sessions and outputs — plus terminal, autopilot and Facebook creds per project.</p>
+                <ul>
+                  <li>Pick the agent CLI (Claude Code / Codex / OpenCode) per project.</li>
+                  <li>Briefs, outputs and folders one click away.</li>
+                  <li>Live sessions tracked on the dashboard.</li>
+                </ul>
+                <div class="chips"><span>workspaces</span><span>briefs</span><span>sessions</span></div>
+              </div>
+              <div class="panel-shot"><div class="window sm"><div class="window-bar"><span class="wdot r"></span><span class="wdot y"></span><span class="wdot g"></span><span class="window-title">Projects</span></div><img src="shots/projects.png" alt="Projects table in Marketing OS" loading="lazy" /></div></div>
+            </article>
+
+            <article class="tab-panel" data-panel="repo" role="tabpanel" hidden>
+              <div class="panel-copy">
+                <h3>Repo Launch</h3>
+                <p>Point at a project folder that already exists on this machine. Claude Code runs inside the repo, reads the real code and produces a launch video with an OpenMontage voiceover.</p>
+                <ul>
+                  <li>The repo is read-only apart from <code>&lt;repo&gt;/brag-output/</code>.</li>
+                  <li>English and Bangla voiceover (Whisper-verified) via helper scripts.</li>
+                  <li>The finished mp4 plays on the page — no upload or publish step.</li>
+                </ul>
+                <div class="chips"><span>brag skill</span><span>OpenMontage</span><span>Bangla VO</span></div>
+              </div>
+              <div class="panel-shot"><div class="window sm"><div class="window-bar"><span class="wdot r"></span><span class="wdot y"></span><span class="wdot g"></span><span class="window-title">Repo Launch</span></div><img src="shots/repo.png" alt="Repo Launch screen in Marketing OS" loading="lazy" /></div></div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="pipeline">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="eyebrow">Generation pipeline</p>
+          <h2>Every scheduled run follows the same five steps.</h2>
+          <p class="sec-sub">Research the market, create one unique piece, prove it is not a duplicate, record and QC it, then publish through a gate.</p>
+        </div>
+        <ol class="pipeline">
+          <li class="step">
+            <span class="step-no">01</span>
+            <h3>Research</h3>
+            <p>Competitors plus our own last few days of posts &amp; performance → <code>01-brief/RESEARCH.md</code>.</p>
+          </li>
+          <li class="step">
+            <span class="step-no">02</span>
+            <h3>Create</h3>
+            <p>One brand-new, unique piece that applies an observed trend — rendered with ffmpeg/Pillow or generated through the chosen skill.</p>
+          </li>
+          <li class="step">
+            <span class="step-no">03</span>
+            <h3>Duplicate check</h3>
+            <p><code>registry.py check</code> against Postgres; an exact, near or same-source match sends the agent back to change the angle.</p>
+          </li>
+          <li class="step">
+            <span class="step-no">04</span>
+            <h3>Record + QC</h3>
+            <p><code>registry.py record</code>, then the QC skill writes its verdict with <code>registry.py qc --verdict pass|fail</code>.</p>
+          </li>
+          <li class="step">
+            <span class="step-no">05</span>
+            <h3>Publish (gated)</h3>
+            <p><code>publish_gate.py</code> re-verifies the duplicate check and a pass verdict, then posts via <code>fbpost.py</code> and marks the asset published.</p>
+          </li>
+        </ol>
+        <p class="pipeline-note"><code>scripts/publish_gate.py</code> is the single chokepoint — nothing reaches Facebook without passing the registry dedup check and, for video/static, a QC pass. Memes are exempt from QC but not from dedup.</p>
+      </div>
+    </section>
+
+    <section class="section" id="guardrails">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="eyebrow">Guardrails</p>
+          <h2>Anti-duplication, QC and encrypted publishing built in.</h2>
+        </div>
+        <div class="guard-grid">
+          <article class="gcard gcard-wide">
+            <h3>Duplicate detection in four layers</h3>
+            <p>Every generated or published asset is recorded in PostgreSQL with an exact hash and a perceptual hash plus source info, so the same video, static or meme is never produced or lightly re-edited twice.</p>
+            <div class="layers">
+              <div class="layer"><b>sha256</b><span>exact file</span></div>
+              <div class="layer"><b>pHash</b><span>near — trimmed, re-encoded, re-captioned</span></div>
+              <div class="layer"><b>source window</b><span>same clip / scene / actor, rolling 14 days</span></div>
+              <div class="layer opt"><b>semantic RAG</b><span>optional — same idea, reworded (openai · gemini · cohere · mock)</span></div>
+            </div>
+            <p class="fine">Embeddings are stored as plain <code>REAL[]</code> in <code>asset_embeddings</code> — no pgvector, no superuser. Cosine similarity is computed in-process.</p>
+          </article>
+
+          <article class="gcard">
+            <h3>QC verdict contract</h3>
+            <p>The <code>creative-qc-approver</code> skill reviews each rendered asset against the brief, objective, product truth and brand rules. The verdict maps straight into the registry:</p>
+            <table class="vtable">
+              <thead><tr><th>QC skill verdict</th><th>Registry</th></tr></thead>
+              <tbody>
+                <tr><td><code>APPROVED</code></td><td><span class="pill ok">pass</span></td></tr>
+                <tr><td><code>APPROVED_WITH_MINOR_FEEDBACK</code> (non-blocking)</td><td><span class="pill ok">pass</span></td></tr>
+                <tr><td><code>MAJOR_REVISION_REQUIRED</code></td><td><span class="pill bad">fail</span></td></tr>
+                <tr><td><code>QC_BLOCKED</code></td><td><span class="pill bad">fail</span></td></tr>
+              </tbody>
+            </table>
+            <p class="fine">Only a <code>pass</code> unlocks <code>publish_gate.py</code>; on <code>fail</code> the agent fixes, re-renders and re-runs the check.</p>
+          </article>
+
+          <article class="gcard">
+            <h3>Encrypted Page credentials</h3>
+            <p>Page credentials are stored <b>AES-256-GCM encrypted locally</b> — never logged, never shown. The app injects <code>FB_PAGE_ID</code> / <code>FB_PAGE_TOKEN</code> into the bot session's env and scripts post through the Graph API <code>/videos</code> endpoint.</p>
+            <p class="fine"><code>data/secrets.key</code> and <code>data/registry.json</code> are excluded from git by design — never push them.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="features">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="eyebrow">Everything else</p>
+          <h2>The rest of the box.</h2>
+        </div>
+        <div class="feat-grid">
+          <article class="fcard"><div class="ficon"><svg viewBox="0 0 24 24"><path d="M4 17l6-5-6-5"/><path d="M12 19h8"/></svg></div><h3>Live terminal</h3><p>Real PTY (node-pty + xterm.js) running Claude Code, Codex or OpenCode in a project folder, with a model picker for the session.</p></article>
+          <article class="fcard"><div class="ficon"><svg viewBox="0 0 24 24"><path d="M13 2L4 14h6l-1 8 9-12h-6z"/></svg></div><h3>Autopilot</h3><p>One-click headless run — <code>claude -p</code> stream-json, <code>codex exec</code>, <code>opencode run</code> — with brief, brand assets and your instructions. Approvals and questions handled in-app.</p></article>
+          <article class="fcard"><div class="ficon"><svg viewBox="0 0 24 24"><path d="M5 19L19 5"/></svg></div><h3>/ skill picker</h3><p>Type <code>/</code> in any prompt box to attach an installed skill — scanned from Claude, agents, OpenCode and plugin folders plus bundled skills. Its SKILL.md is injected into that session.</p></article>
+          <article class="fcard"><div class="ficon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Schedulers</h3><p>Per-bot: every 2 / 4 / 6 / 12 / 24 hours or daily at HH:MM. Save, run now, stop, open session — with run history and post permalinks.</p></article>
+          <article class="fcard"><div class="ficon"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.2 1 2h6c0-.8.4-1.5 1-2A7 7 0 0 0 12 2z"/></svg></div><h3>Idea Pool</h3><p>Scrape any URL or RSS into a searchable pool, then send ideas to projects as briefs.</p></article>
+          <article class="fcard"><div class="ficon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></div><h3>Brand assets</h3><p>Drop markdown or images into <code>assets/</code> — brand bible, product bible — and they are injected into every agent run.</p></article>
+          <article class="fcard"><div class="ficon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></div><h3>Outputs gallery</h3><p>Watches every project folder; videos, images, docs and audio appear automatically.</p></article>
+          <article class="fcard"><div class="ficon"><svg viewBox="0 0 24 24"><path d="M7 17L17 7"/><path d="M9 7h8v8"/></svg></div><h3>Facebook publishing</h3><p>Page credentials encrypted locally, Graph API posting, <code>--delete POST_ID</code> cleanup, first-comment CTA support.</p></article>
+          <article class="fcard"><div class="ficon"><svg viewBox="0 0 24 24"><path d="M12 16V4"/><path d="M7 9l5-5 5 5"/><path d="M4 20h16"/></svg></div><h3>Custom content</h3><p>Upload a specific image or video, or set a source URL / local path — injected so the piece is built around it. Pipeline still applies.</p></article>
+          <article class="fcard"><div class="ficon"><svg viewBox="0 0 24 24"><path d="M4 20V11"/><path d="M10 20V4"/><path d="M16 20v-7"/><path d="M2 20h20"/></svg></div><h3>Performance store</h3><p>Every published post's reach, impressions, likes, comments, shares, views and watch time polled every 6 hours and stored as time-series snapshots.</p></article>
+          <article class="fcard"><div class="ficon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 10v10"/></svg></div><h3>Registry tab</h3><p>Dashboard over the Postgres registry: assets, published, duplicates blocked, QC pass rate, checks run, feedback — with page, studio and search filters.</p></article>
+          <article class="fcard"><div class="ficon"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><h3>Feedback tab</h3><p>Anyone can leave manual feedback (rating, sentiment, comment) on a static, video or meme — stored in Postgres and summarised in the Registry tab.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="stack">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="eyebrow">Under the hood</p>
+          <h2>Local-first, boring in the best way.</h2>
+        </div>
+        <div class="stack-row">
+          <div class="stack-group">
+            <h3>App</h3>
+            <div class="chips big"><span>Electron 44</span><span>Node 24</span><span>better-sqlite3</span><span>node-pty</span><span>xterm.js</span><span>cheerio</span></div>
+          </div>
+          <div class="stack-group">
+            <h3>Pipelines</h3>
+            <div class="chips big"><span>Python 3</span><span>Pillow</span><span>ffmpeg / ffprobe</span><span>yt-dlp</span><span>OpenMontage</span><span>Whisper</span></div>
+          </div>
+          <div class="stack-group">
+            <h3>Data &amp; publishing</h3>
+            <div class="chips big"><span>PostgreSQL</span><span>Facebook Graph API</span><span>AES-256-GCM</span><span>SQLite</span><span>Google Drive</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="start">
+      <div class="wrap start-grid">
+        <div class="start-copy">
+          <p class="eyebrow">Quick start</p>
+          <h2>Clone it and run it in four commands.</h2>
+          <p class="sec-sub">Windows / macOS / Linux. Built with Electron 44+, Node 22+ and Python 3.</p>
+          <ol class="steps">
+            <li><b>Clone</b> the repo from <a href="https://github.com/ahnough/harness" target="_blank" rel="noopener">github.com/ahnough/harness</a>.</li>
+            <li><b>Install</b> dependencies, then rebuild the native modules for Electron.</li>
+            <li><b>Start</b> the app — or run <code>npm run smoke</code> for a headless check (<code>SMOKE OK</code>).</li>
+            <li><b>Configure</b> your agent CLI and tools on PATH: <code>claude</code> / <code>codex</code> / <code>opencode</code>, <code>yt-dlp</code>, <code>ffmpeg</code>, <code>ffprobe</code>, Python + Pillow.</li>
+          </ol>
+          <p class="fine">Optional: PostgreSQL connection string in <code>data/registry.json</code> for the content registry and performance store.</p>
+        </div>
+        <div class="code-card">
+          <div class="code-head">
+            <span class="wdot r"></span><span class="wdot y"></span><span class="wdot g"></span>
+            <span class="code-title">terminal</span>
+            <button class="copy-btn" type="button" data-copy="git clone https://github.com/ahnough/harness.git&#10;cd harness&#10;npm install&#10;npm run rebuild&#10;npm start" aria-label="Copy commands">Copy</button>
+          </div>
+          <pre class="code"><span class="c-dim"># get the code</span>
+<span class="c-pro">$</span> git clone https://github.com/ahnough/harness.git
+<span class="c-pro">$</span> cd harness
+
+<span class="c-dim"># install + rebuild native modules for Electron</span>
+<span class="c-pro">$</span> npm install
+<span class="c-pro">$</span> npm run rebuild
+<span class="c-dim"># (or: npx electron-rebuild -f -w node-pty -w better-sqlite3)</span>
+
+<span class="c-dim"># verify + run</span>
+<span class="c-pro">$</span> npm run smoke    <span class="c-dim"># → SMOKE OK</span>
+<span class="c-pro">$</span> npm start</pre>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-in">
+      <div class="fleft">
+        <span class="logo sm">MO</span>
+        <div>
+          <div class="ftitle">Marketing OS</div>
+          <div class="fsub">Desktop control tower for AI video &amp; meme pipelines.</div>
+        </div>
+      </div>
+      <div class="fright">
+        <a href="https://github.com/ahnough/harness" target="_blank" rel="noopener">github.com/ahnough/harness</a>
+        <a href="https://github.com/ShuvoGT/harness" target="_blank" rel="noopener">upstream: ShuvoGT/harness</a>
+        <span class="fnote">Internal tooling — see repo owners for access terms.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="site.js"></script>
+</body>
+</html>
